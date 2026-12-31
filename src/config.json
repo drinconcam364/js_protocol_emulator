@@ -39,7 +39,8 @@
     "substituting_steps": { "+OpenROAD.GeneratePDN": "Project.ExtendPowerStripes" }
   },
 
-  "//": "Macro views straight from the PDK (sg13cmos5l_sram is a link to sg13g2_sram).",
+  "//": "Macro GDS and timing straight from the PDK (sg13cmos5l_sram is a link to sg13g2_sram).",
+  "//": "The LEF is a local copy with 16 Metal4 obstructions split, see the note at the top of that file.",
   "//": "The instance sits at the bottom left, flipped (FS) so that its pins (on its bottom edge) face up",
   "//": "towards the logic. x = 3.36 puts the macro's power columns right under the PDN stripes (defined by PDN_* below).",
   "MACROS": {
@@ -48,7 +49,7 @@
         "mem.sram": { "location": [3.36, 3.78], "orientation": "FS" }
       },
       "gds": ["pdk_dir::libs.ref/sg13cmos5l_sram/gds/RM_IHPSG13_1P_256x16_c2_bm_bist.gds"],
-      "lef": ["pdk_dir::libs.ref/sg13cmos5l_sram/lef/RM_IHPSG13_1P_256x16_c2_bm_bist.lef"],
+      "lef": ["dir::RM_IHPSG13_1P_256x16_c2_bm_bist.lef"],
       "lib": {
         "*_typ_*": ["pdk_dir::libs.ref/sg13cmos5l_sram/lib/RM_IHPSG13_1P_256x16_c2_bm_bist_typ_1p20V_25C.lib"],
         "*_fast_*": ["pdk_dir::libs.ref/sg13cmos5l_sram/lib/RM_IHPSG13_1P_256x16_c2_bm_bist_fast_1p32V_m55C.lib"],
