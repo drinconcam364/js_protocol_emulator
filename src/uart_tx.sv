@@ -25,7 +25,7 @@ module uart_tx #(
             clk_counter <= {CLK_COUNTER_WIDTH{1'b0}};
         end else if (accept) begin
             clk_counter <= {CLK_COUNTER_WIDTH{1'b0}};
-        end else if (clk_counter == CLKS_PER_BIT -1) begin
+        end else if (baud_tick) begin
             clk_counter <= {CLK_COUNTER_WIDTH{1'b0}};
         end else begin
             clk_counter <= clk_counter + 1'b1;
