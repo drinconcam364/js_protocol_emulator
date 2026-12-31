@@ -1,10 +1,8 @@
-module imem #(
-    parameter int BYTE_WIDTH = 8
-) (
+module imem (
     input logic clk,
     input logic en,
     input logic we,
-    input logic [BYTE_WIDTH - 1:0] addr,
+    input logic [7:0] addr,
     input logic [15:0] wdata,
     output logic[15:0] rdata
 );
