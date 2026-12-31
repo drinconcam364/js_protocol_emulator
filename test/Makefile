@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.sv # Add every new file here with space in between
+PROJECT_SOURCES = project.sv uart_tx.sv# Add every new file here with space in between
 
 ifneq ($(GATES),yes)
 
